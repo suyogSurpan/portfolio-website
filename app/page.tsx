@@ -5,7 +5,8 @@ import About from "@/components/About";
 import { Skills } from "@/components/Skills";
 import { Experience } from "@/components/Experience";
 import Navbar from "@/components/Navbar";
-import { SearchFilter } from "@/components/SearchFilter";
+// import { SearchFilter } from "@/components/SearchFilter";
+// import SkillsCircle from "@/components/skills/SkillsCircle";
 
 export const metadata = {
   title: "Suyog Surpan | Frontend Engineer",
@@ -48,6 +49,7 @@ export default function Page() {
 
         <section id="skills">
           <Skills />
+          {/* <SkillsCircle /> */}
         </section>
 
         <section id="experience">
