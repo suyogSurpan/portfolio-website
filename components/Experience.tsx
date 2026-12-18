@@ -6,7 +6,7 @@ const timeline = [
   {
     role: "Full Stack Engineer",
     company: "Current Company",
-    period: "2024 – Present",
+    period: "2024 – 2025",
     points: [
       "Built scalable React components",
       "Improved performance and UX",
