@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const timeline = [
   {
-    role: "Frontend Engineer",
+    role: "Full Stack Engineer",
     company: "Current Company",
     period: "2024 – Present",
     points: [
